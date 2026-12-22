@@ -78,6 +78,7 @@
       <form id="signup-security-popup-form" class="stacked-form hidden">
         <div style="text-align: center; margin-bottom: 4px;">
           <span style="font-size: 0.82rem; font-weight: 700; color: var(--primary); text-transform: uppercase; letter-spacing: 0.05em;">Security Setup</span>
+          <p style="font-size: 0.86rem; color: var(--text-muted); margin-top: 4px;">Configure a security question & secret word to protect account recovery before finalization.</p>
         </div>
         <div class="form-group">
           <label for="popup-signup-hint">Security Hint Question</label>
@@ -128,6 +129,7 @@
         <h3 style="font-size: 1.2rem; font-weight: 800;">Confirm Password</h3>
         <button type="button" id="close-password-prompt-btn" class="icon-btn" aria-label="Close">✕</button>
       </div>
+      <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 16px;">Please enter your account password to authorize updating your security question and secret word.</p>
       <form id="password-prompt-form" class="stacked-form">
         <div class="form-group">
           <label for="prompt-password-input">Current Password</label>
@@ -360,6 +362,7 @@
         <section id="tab-calendar" class="tab-content">
           <div class="notion-page-header">
             <h1 class="page-title">Calendar & Milestone Planner</h1>
+            <p class="page-subtitle">Tap any day block to target that date instantly, or edit/delete existing events below.</p>
           </div>
 
           <div class="panel">
@@ -395,6 +398,7 @@
         <section id="tab-timetable" class="tab-content">
           <div class="notion-page-header">
             <h1 class="page-title">Weekly Schedule Matrix</h1>
+            <p class="page-subtitle">Structure your weekly coursework and recurring blocks.</p>
           </div>
 
           <div class="panel">
@@ -431,6 +435,7 @@
         <section id="tab-habits" class="tab-content">
           <div class="notion-page-header">
             <h1 class="page-title">Habits</h1>
+            <p class="page-subtitle">Build streak consistency with daily check-ins and tracking.</p>
           </div>
 
           <div class="panel">
@@ -452,6 +457,7 @@
         <section id="tab-budget" class="tab-content">
           <div class="notion-page-header">
             <h1 class="page-title">Financial Tracker & Bill Splitter</h1>
+            <p class="page-subtitle">Track income, expense logs, and split shared costs.</p>
           </div>
 
           <div class="metrics-grid">
@@ -495,6 +501,7 @@
         <section id="tab-tasks" class="tab-content">
           <div class="notion-page-header">
             <h1 class="page-title">Tasks & Focus Timer</h1>
+            <p class="page-subtitle">Manage project work states and stay focused with Pomodoro sprints.</p>
           </div>
 
           <div class="timer-container panel">
@@ -535,6 +542,7 @@
         <section id="tab-notes" class="tab-content">
           <div class="notion-page-header">
             <h1 class="page-title">Notes & Scratchpad</h1>
+            <p class="page-subtitle">Instant notes, code snippets, and daily logs.</p>
           </div>
 
           <div class="panel">
@@ -553,6 +561,7 @@
         <section id="tab-analytics" class="tab-content">
           <div class="notion-page-header">
             <h1 class="page-title">Analytics</h1>
+            <p class="page-subtitle">Real-time statistics on your workspace throughput and habits.</p>
           </div>
 
           <div class="metrics-grid">
@@ -574,6 +583,7 @@
         <section id="tab-profile" class="tab-content">
           <div class="notion-page-header">
             <h1 class="page-title">Profile & Security Settings</h1>
+            <p class="page-subtitle">Manage your account details, password, security recovery question, and universal push notifications.</p>
           </div>
 
           <div class="panel-group">
@@ -598,6 +608,9 @@
 
             <div class="panel">
               <h3>Universal Push Notifications</h3>
+              <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 14px;">
+                Get native reminders for events and schedule blocks while Chronos is open or running in the background of your browser.
+              </p>
               <div class="system-health-list" style="margin-bottom: 14px;">
                 <div class="health-item">
                   <span>System Permission</span>
@@ -633,6 +646,9 @@
 
             <div class="panel">
               <h3>Security Question & Secret Word</h3>
+              <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 12px;">
+                Protected recovery question for resetting your password. Saving changes requires password authorization.
+              </p>
               <form id="security-question-form" class="stacked-form">
                 <div class="form-group">
                   <label for="sq-hint">Hint Question</label>
