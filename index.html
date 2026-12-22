@@ -32,17 +32,18 @@
           <span class="brand-name">Chronos</span>
         </div>
         <h3 id="auth-title">Welcome Back</h3>
+        <p id="auth-subtitle" class="text-muted">Sign in to your account to access your workspace</p>
       </div>
 
       <!-- LOGIN FORM -->
       <form id="login-form" class="stacked-form">
         <div class="form-group">
           <label for="login-username">Username</label>
-          <input type="text" id="login-username" placeholder="Username" required autocomplete="username">
+          <input type="text" id="login-username" placeholder="Enter your username" required autocomplete="username">
         </div>
         <div class="form-group">
           <label for="login-password">Password</label>
-          <input type="password" id="login-password" placeholder="Password" required autocomplete="current-password">
+          <input type="password" id="login-password" placeholder="Enter your password" required autocomplete="current-password">
         </div>
         <div style="text-align: right; margin-top: -6px;">
           <a href="#" id="show-forgot-btn" style="font-size: 0.8rem; color: var(--primary); text-decoration: none; font-weight: 600;">Forgot password?</a>
@@ -57,11 +58,11 @@
       <form id="signup-form" class="stacked-form hidden">
         <div class="form-group">
           <label for="signup-name">Full Name</label>
-          <input type="text" id="signup-name" placeholder="Full name" required autocomplete="name">
+          <input type="text" id="signup-name" placeholder="e.g. Thar Yar Htet Myat" required autocomplete="name">
         </div>
         <div class="form-group">
           <label for="signup-username">Username</label>
-          <input type="text" id="signup-username" placeholder="Username" required autocomplete="username">
+          <input type="text" id="signup-username" placeholder="Choose a username" required autocomplete="username">
         </div>
         <div class="form-group">
           <label for="signup-password">Password</label>
@@ -79,14 +80,14 @@
           <span style="font-size: 0.82rem; font-weight: 700; color: var(--primary); text-transform: uppercase; letter-spacing: 0.05em;">Security Setup</span>
         </div>
         <div class="form-group">
-          <label for="popup-signup-hint">Security Question</label>
-          <input type="text" id="popup-signup-hint" placeholder="Security question" required>
+          <label for="popup-signup-hint">Security Hint Question</label>
+          <input type="text" id="popup-signup-hint" placeholder="e.g. What was my first tactical game?" required>
         </div>
         <div class="form-group">
-          <label for="popup-signup-secret">Answer</label>
-          <input type="text" id="popup-signup-secret" placeholder="Answer" required>
+          <label for="popup-signup-secret">Secret Word (Answer)</label>
+          <input type="text" id="popup-signup-secret" placeholder="Your secret recovery word" required>
         </div>
-        <button type="submit" class="btn primary full-width">Create Account</button>
+        <button type="submit" class="btn primary full-width">Finalize Account Creation</button>
       </form>
 
       <!-- FORGOT PASSWORD FORM -->
@@ -94,27 +95,27 @@
         <div class="form-group">
           <label for="forgot-username">Username</label>
           <div style="display: flex; gap: 8px;">
-            <input type="text" id="forgot-username" placeholder="Username" required style="flex: 1;">
+            <input type="text" id="forgot-username" placeholder="Enter your username" required style="flex: 1;">
             <button type="button" id="load-hint-btn" class="btn secondary">Get Hint</button>
           </div>
         </div>
         <div id="forgot-hint-box" class="result-box hidden" style="margin-top: 0; padding: 10px; background: var(--bg-sidebar); border-radius: var(--radius); border: 1px solid var(--border);">
-          <small style="color: var(--text-muted); display: block; font-weight: 700;">SECURITY HINT</small>
+          <small style="color: var(--text-muted); display: block; font-weight: 700;">SECURITY HINT:</small>
           <span id="forgot-hint-text" style="font-weight: 600; color: var(--text-main);"></span>
         </div>
         <div id="forgot-step-2" class="stacked-form hidden">
           <div class="form-group">
-            <label for="forgot-secret">Answer</label>
-            <input type="text" id="forgot-secret" placeholder="Answer" required>
+            <label for="forgot-secret">Secret Word</label>
+            <input type="text" id="forgot-secret" placeholder="Enter your secret word" required>
           </div>
           <div class="form-group">
             <label for="forgot-new-password">New Password</label>
-            <input type="password" id="forgot-new-password" placeholder="At least 8 characters" minlength="8" required>
+            <input type="password" id="forgot-new-password" placeholder="Enter new password" minlength="8" required>
           </div>
           <button type="submit" class="btn primary full-width">Reset Password</button>
         </div>
         <p class="auth-switch-text">
-          <a href="#" id="back-to-login-btn">Back to Sign In</a>
+          Remembered your password? <a href="#" id="back-to-login-btn">Back to Sign In</a>
         </p>
       </form>
     </div>
@@ -130,9 +131,9 @@
       <form id="password-prompt-form" class="stacked-form">
         <div class="form-group">
           <label for="prompt-password-input">Current Password</label>
-          <input type="password" id="prompt-password-input" placeholder="Password" required autocomplete="current-password">
+          <input type="password" id="prompt-password-input" placeholder="Enter your password" required autocomplete="current-password">
         </div>
-        <button type="submit" class="btn primary full-width">Save</button>
+        <button type="submit" class="btn primary full-width">Authorize & Save</button>
       </form>
     </div>
   </div>
@@ -148,7 +149,7 @@
       <form id="edit-event-form" class="stacked-form hidden">
         <input type="hidden" id="edit-event-id">
         <div class="form-group">
-          <label for="edit-event-title">Event</label>
+          <label for="edit-event-title">Event Description</label>
           <input type="text" id="edit-event-title" required>
         </div>
         <div class="form-group">
@@ -156,20 +157,20 @@
           <input type="date" id="edit-event-date" required>
         </div>
         <div class="form-group">
-          <label for="edit-event-time">Time</label>
+          <label for="edit-event-time">Reminder Time (Optional)</label>
           <input type="time" id="edit-event-time">
         </div>
-        <button type="submit" class="btn primary full-width">Save</button>
+        <button type="submit" class="btn primary full-width">Save Event Changes</button>
       </form>
 
       <form id="edit-timetable-form" class="stacked-form hidden">
         <input type="hidden" id="edit-tt-id">
         <div class="form-group">
-          <label for="edit-tt-title">Activity</label>
+          <label for="edit-tt-title">Subject / Activity</label>
           <input type="text" id="edit-tt-title" required>
         </div>
         <div class="form-group">
-          <label for="edit-tt-day">Day</label>
+          <label for="edit-tt-day">Day of Week</label>
           <select id="edit-tt-day">
             <option value="Monday">Monday</option>
             <option value="Tuesday">Tuesday</option>
@@ -182,19 +183,19 @@
         </div>
         <div class="form-row">
           <div class="form-group" style="flex: 1;">
-            <label for="edit-tt-start">Start</label>
+            <label for="edit-tt-start">Start Time</label>
             <input type="time" id="edit-tt-start" required>
           </div>
           <div class="form-group" style="flex: 1;">
-            <label for="edit-tt-end">End</label>
+            <label for="edit-tt-end">End Time</label>
             <input type="time" id="edit-tt-end" required>
           </div>
         </div>
         <div class="form-group">
-          <label for="edit-tt-location">Location</label>
-          <input type="text" id="edit-tt-location" placeholder="Location">
+          <label for="edit-tt-location">Location / Room</label>
+          <input type="text" id="edit-tt-location" placeholder="Optional">
         </div>
-        <button type="submit" class="btn primary full-width">Save</button>
+        <button type="submit" class="btn primary full-width">Save Schedule Changes</button>
       </form>
     </div>
   </div>
@@ -214,7 +215,7 @@
       <div class="sidebar-search">
         <button id="global-search-trigger" class="search-btn">
           <span class="search-icon">🔍</span>
-          <span class="search-placeholder">Search...</span>
+          <span class="search-placeholder">Quick Command...</span>
           <kbd class="desktop-only">Ctrl+K</kbd>
         </button>
       </div>
@@ -228,16 +229,16 @@
         </button>
         <button class="nav-item" data-tab="calendar">
           <span class="nav-icon">📅</span>
-          <span class="nav-label">Calendar</span>
+          <span class="nav-label">Calendar & Events</span>
           <span class="nav-shortcut desktop-only">Alt+1</span>
         </button>
         <button class="nav-item" data-tab="timetable">
           <span class="nav-icon">🗓️</span>
-          <span class="nav-label">Schedule</span>
+          <span class="nav-label">Weekly Schedule</span>
           <span class="nav-shortcut desktop-only">Alt+2</span>
         </button>
 
-        <div class="nav-group-label">TRACKERS</div>
+        <div class="nav-group-label">LOGS & TRACKERS</div>
         <button class="nav-item" data-tab="habits">
           <span class="nav-icon">⚡</span>
           <span class="nav-label">Habits</span>
@@ -245,17 +246,17 @@
         </button>
         <button class="nav-item" data-tab="budget">
           <span class="nav-icon">💳</span>
-          <span class="nav-label">Budget</span>
+          <span class="nav-label">Finance & Budget</span>
           <span class="nav-shortcut desktop-only">Alt+4</span>
         </button>
         <button class="nav-item" data-tab="tasks">
           <span class="nav-icon">🎯</span>
-          <span class="nav-label">Tasks</span>
+          <span class="nav-label">Tasks & Focus</span>
           <span class="nav-shortcut desktop-only">Alt+5</span>
         </button>
         <button class="nav-item" data-tab="notes">
           <span class="nav-icon">📝</span>
-          <span class="nav-label">Notes</span>
+          <span class="nav-label">Notes & Scratchpad</span>
           <span class="nav-shortcut desktop-only">Alt+6</span>
         </button>
         <button class="nav-item" data-tab="analytics">
@@ -267,17 +268,17 @@
         <div class="nav-group-label">ACCOUNT</div>
         <button class="nav-item" data-tab="profile">
           <span class="nav-icon">👤</span>
-          <span class="nav-label">Profile</span>
+          <span class="nav-label">Profile & Security</span>
           <span class="nav-shortcut desktop-only">Alt+8</span>
         </button>
       </nav>
 
       <div class="sidebar-footer">
-        <div class="user-profile-badge" id="user-profile-badge" style="cursor: pointer;">
+        <div class="user-profile-badge" id="user-profile-badge" style="cursor: pointer;" title="Open Profile & Security">
           <div class="user-avatar" id="user-avatar-initials">--</div>
           <div class="user-details">
             <span class="user-name" id="user-display-name">Guest</span>
-            <span class="user-status" id="user-status-text">Offline</span>
+            <span class="user-status" id="user-status-text">● Offline</span>
           </div>
           <button id="logout-btn" class="icon-btn logout-icon-btn" title="Sign Out">🚪</button>
         </div>
@@ -286,8 +287,8 @@
           <button id="theme-toggle-btn" class="sidebar-action-btn">
             <span class="action-icon">🌙</span> Dark
           </button>
-          <button id="export-data-btn" class="sidebar-action-btn">💾 Backup</button>
-          <label for="import-data-file" class="sidebar-action-btn" style="cursor: pointer;">📂 Restore</label>
+          <button id="export-data-btn" class="sidebar-action-btn" title="Export Backup">💾 Backup</button>
+          <label for="import-data-file" class="sidebar-action-btn" title="Restore Data" style="cursor: pointer;">📂 Restore</label>
           <input type="file" id="import-data-file" accept=".json" style="display: none;">
         </div>
       </div>
@@ -302,11 +303,11 @@
           <span id="top-bar-title" class="breadcrumb-current">Home</span>
         </div>
         <div class="top-bar-controls">
-          <button id="notif-quick-btn" class="btn ghost" style="padding: 4px 10px; min-height: 30px; font-size: 0.78rem;">
-            🔔 <span id="notif-status-badge">Alerts</span>
+          <button id="notif-quick-btn" class="btn ghost" style="padding: 4px 10px; min-height: 30px; font-size: 0.78rem;" title="Enable Push Notifications">
+            🔔 <span id="notif-status-badge">Enable Alerts</span>
           </button>
           <div class="status-indicator desktop-only">
-            <span class="pulse-dot"></span> <strong id="sync-status">Encrypted</strong>
+            <span class="pulse-dot"></span> Status: <strong id="sync-status">Encrypted (AES-GCM)</strong>
           </div>
         </div>
       </header>
@@ -315,7 +316,7 @@
         <!-- DASHBOARD TAB -->
         <section id="tab-dashboard" class="tab-content active">
           <div class="notion-page-header">
-            <h1 class="page-title">Home</h1>
+            <h1 class="page-title">Chronos Workspace 👋</h1>
             <p id="current-date-display" class="page-subtitle"></p>
           </div>
 
@@ -323,14 +324,14 @@
             <div class="metric-card">
               <div class="metric-header">
                 <span>Pending Tasks</span>
-                <span class="metric-trend upward">Active</span>
+                <span class="metric-trend upward">↑ Active</span>
               </div>
               <strong id="dash-tasks-count" class="metric-value">0</strong>
             </div>
             <div class="metric-card">
               <div class="metric-header">
                 <span>Active Habits</span>
-                <span class="metric-trend neutral">Tracked</span>
+                <span class="metric-trend neutral">● Tracked</span>
               </div>
               <strong id="dash-habits-count" class="metric-value">0</strong>
             </div>
@@ -345,7 +346,7 @@
 
           <div class="dashboard-widgets-grid">
             <div class="panel widget-panel">
-              <h3>Today</h3>
+              <h3>Today's Agenda & Schedule</h3>
               <ul id="dash-agenda-list" class="item-list"></ul>
             </div>
             <div class="panel widget-panel">
@@ -358,7 +359,7 @@
         <!-- CALENDAR TAB -->
         <section id="tab-calendar" class="tab-content">
           <div class="notion-page-header">
-            <h1 class="page-title">Calendar</h1>
+            <h1 class="page-title">Calendar & Milestone Planner</h1>
           </div>
 
           <div class="panel">
@@ -379,12 +380,12 @@
           </div>
 
           <div class="panel" id="event-form-panel">
-            <h3>Events</h3>
+            <h3>Add Event / Reminder</h3>
             <form id="event-form" class="inline-form">
-              <input type="text" id="event-title" placeholder="Event title" required>
+              <input type="text" id="event-title" placeholder="Event description..." required>
               <input type="date" id="event-date" required>
-              <input type="time" id="event-time">
-              <button type="submit" class="btn primary">Add</button>
+              <input type="time" id="event-time" title="Optional reminder time">
+              <button type="submit" class="btn primary">Add Event</button>
             </form>
             <ul id="event-list" class="item-list margin-top-md"></ul>
           </div>
@@ -393,14 +394,14 @@
         <!-- TIMETABLE TAB -->
         <section id="tab-timetable" class="tab-content">
           <div class="notion-page-header">
-            <h1 class="page-title">Schedule</h1>
+            <h1 class="page-title">Weekly Schedule Matrix</h1>
           </div>
 
           <div class="panel">
-            <h3>New Block</h3>
+            <h3>Add Schedule Block</h3>
             <form id="timetable-form" class="stacked-form">
               <div class="form-row">
-                <input type="text" id="tt-title" placeholder="Activity" required style="flex: 2;">
+                <input type="text" id="tt-title" placeholder="Subject / Activity" required style="flex: 2;">
                 <select id="tt-day" style="flex: 1;">
                   <option value="Monday">Monday</option>
                   <option value="Tuesday">Tuesday</option>
@@ -414,14 +415,14 @@
               <div class="form-row">
                 <input type="time" id="tt-start" required style="flex: 1;">
                 <input type="time" id="tt-end" required style="flex: 1;">
-                <input type="text" id="tt-location" placeholder="Location" style="flex: 1;">
+                <input type="text" id="tt-location" placeholder="Location / Room (Optional)" style="flex: 1;">
               </div>
-              <button type="submit" class="btn primary">Add</button>
+              <button type="submit" class="btn primary">Add Schedule Block</button>
             </form>
           </div>
 
           <div class="panel">
-            <h3>Week</h3>
+            <h3>Weekly Schedule</h3>
             <div id="timetable-matrix" class="timetable-matrix"></div>
           </div>
         </section>
@@ -433,16 +434,16 @@
           </div>
 
           <div class="panel">
-            <h3>New Habit</h3>
+            <h3>Create Habit Tracker</h3>
             <form id="habit-form" class="inline-form">
-              <input type="text" id="habit-name" placeholder="Habit" required>
+              <input type="text" id="habit-name" placeholder="Habit name" required>
               <input type="text" id="habit-category" placeholder="Category" required>
-              <button type="submit" class="btn primary">Add</button>
+              <button type="submit" class="btn primary">Add Habit</button>
             </form>
           </div>
 
           <div class="panel">
-            <h3>Habits</h3>
+            <h3>Active Habits</h3>
             <ul id="habit-list" class="item-list"></ul>
           </div>
         </section>
@@ -450,42 +451,42 @@
         <!-- BUDGET TAB -->
         <section id="tab-budget" class="tab-content">
           <div class="notion-page-header">
-            <h1 class="page-title">Budget</h1>
+            <h1 class="page-title">Financial Tracker & Bill Splitter</h1>
           </div>
 
           <div class="metrics-grid">
-            <div class="metric-card"><span>Balance</span><strong id="total-balance" class="metric-value">$0.00</strong></div>
-            <div class="metric-card"><span>Income</span><strong id="total-income" class="metric-value positive">$0.00</strong></div>
-            <div class="metric-card"><span>Expenses</span><strong id="total-expenses" class="metric-value negative">$0.00</strong></div>
+            <div class="metric-card"><span>Total Balance</span><strong id="total-balance" class="metric-value">$0.00</strong></div>
+            <div class="metric-card"><span>Monthly Income</span><strong id="total-income" class="metric-value positive">$0.00</strong></div>
+            <div class="metric-card"><span>Monthly Expenses</span><strong id="total-expenses" class="metric-value negative">$0.00</strong></div>
           </div>
 
           <div class="panel-group">
             <div class="panel">
-              <h3>Transaction</h3>
+              <h3>Record Transaction</h3>
               <form id="transaction-form" class="stacked-form">
                 <input type="text" id="trans-title" placeholder="Description" required>
-                <input type="number" id="trans-amount" placeholder="Amount" step="0.01" required>
+                <input type="number" id="trans-amount" placeholder="Amount ($)" step="0.01" required>
                 <select id="trans-type">
                   <option value="expense">Expense</option>
                   <option value="income">Income</option>
                 </select>
-                <button type="submit" class="btn primary">Add</button>
+                <button type="submit" class="btn primary">Log Transaction</button>
               </form>
             </div>
 
             <div class="panel">
-              <h3>Split Bill</h3>
+              <h3>Quick Bill Splitter</h3>
               <form id="splitter-form" class="stacked-form">
-                <input type="number" id="split-total" placeholder="Total" step="0.01" required>
-                <input type="number" id="split-people" placeholder="People" min="1" value="2" required>
-                <button type="button" id="calc-split-btn" class="btn secondary">Calculate</button>
+                <input type="number" id="split-total" placeholder="Total Bill ($)" step="0.01" required>
+                <input type="number" id="split-people" placeholder="Number of People" min="1" value="2" required>
+                <button type="button" id="calc-split-btn" class="btn secondary">Calculate Split</button>
               </form>
-              <div id="split-result" class="result-box">$0.00 each</div>
+              <div id="split-result" class="result-box">Each person pays: <strong>$0.00</strong></div>
             </div>
           </div>
 
           <div class="panel">
-            <h3>Ledger</h3>
+            <h3>Transaction Ledger</h3>
             <ul id="transaction-list" class="item-list"></ul>
           </div>
         </section>
@@ -493,24 +494,24 @@
         <!-- TASKS & TIMER TAB -->
         <section id="tab-tasks" class="tab-content">
           <div class="notion-page-header">
-            <h1 class="page-title">Tasks</h1>
+            <h1 class="page-title">Tasks & Focus Timer</h1>
           </div>
 
           <div class="timer-container panel">
-            <div class="timer-badge">FOCUS</div>
+            <div class="timer-badge">POMODORO TIMER</div>
             <h2 id="timer-display">25:00</h2>
             <div class="timer-controls">
-              <button id="start-timer-btn" class="btn primary">Start</button>
+              <button id="start-timer-btn" class="btn primary">Start Focus</button>
               <button id="pause-timer-btn" class="btn secondary">Pause</button>
               <button id="reset-timer-btn" class="btn ghost">Reset</button>
             </div>
           </div>
 
           <div class="panel">
-            <h3>New Task</h3>
+            <h3>New Task Card</h3>
             <form id="task-form" class="inline-form">
-              <input type="text" id="task-title" placeholder="Task" required>
-              <button type="submit" class="btn primary">Add</button>
+              <input type="text" id="task-title" placeholder="Task details..." required>
+              <button type="submit" class="btn primary">Create Task</button>
             </form>
           </div>
 
@@ -524,7 +525,7 @@
               <div id="col-inprogress" class="task-col"></div>
             </div>
             <div class="kanban-col">
-              <h4>Done</h4>
+              <h4>Completed</h4>
               <div id="col-done" class="task-col"></div>
             </div>
           </div>
@@ -533,15 +534,15 @@
         <!-- QUICK NOTES TAB -->
         <section id="tab-notes" class="tab-content">
           <div class="notion-page-header">
-            <h1 class="page-title">Notes</h1>
+            <h1 class="page-title">Notes & Scratchpad</h1>
           </div>
 
           <div class="panel">
-            <h3>New Note</h3>
+            <h3>New Scratchpad Entry</h3>
             <form id="note-form" class="stacked-form">
-              <input type="text" id="note-title" placeholder="Title" required>
-              <textarea id="note-content" placeholder="Note..." rows="4" required></textarea>
-              <button type="submit" class="btn primary">Save</button>
+              <input type="text" id="note-title" placeholder="Topic / Title..." required>
+              <textarea id="note-content" placeholder="Write your thoughts..." rows="4" required></textarea>
+              <button type="submit" class="btn primary">Save Note</button>
             </form>
           </div>
 
@@ -555,16 +556,16 @@
           </div>
 
           <div class="metrics-grid">
-            <div class="metric-card"><span>Tasks</span><strong id="analytics-total-tasks" class="metric-value">0</strong></div>
-            <div class="metric-card"><span>Completion</span><strong id="analytics-completion-rate" class="metric-value positive">0%</strong></div>
-            <div class="metric-card"><span>Habits</span><strong id="analytics-habit-rate" class="metric-value positive">0%</strong></div>
+            <div class="metric-card"><span>Total Tasks Logged</span><strong id="analytics-total-tasks" class="metric-value">0</strong></div>
+            <div class="metric-card"><span>Completion Rate</span><strong id="analytics-completion-rate" class="metric-value positive">0%</strong></div>
+            <div class="metric-card"><span>Habit Efficiency</span><strong id="analytics-habit-rate" class="metric-value positive">0%</strong></div>
           </div>
 
           <div class="panel">
-            <h3>Status</h3>
+            <h3>System Status</h3>
             <div class="system-health-list">
-              <div class="health-item"><span>Mode</span><strong>Local</strong></div>
-              <div class="health-item"><span>Encryption</span><strong>AES-GCM</strong></div>
+              <div class="health-item"><span>Application Status</span><strong>Online (GitHub Pages)</strong></div>
+              <div class="health-item"><span>Storage & Encryption</span><strong>AES-GCM Authenticated Local Storage</strong></div>
             </div>
           </div>
         </section>
@@ -572,76 +573,76 @@
         <!-- PROFILE & SECURITY SETTINGS TAB -->
         <section id="tab-profile" class="tab-content">
           <div class="notion-page-header">
-            <h1 class="page-title">Profile</h1>
+            <h1 class="page-title">Profile & Security Settings</h1>
           </div>
 
           <div class="panel-group">
             <div class="panel">
-              <h3>Account</h3>
+              <h3>Profile Information</h3>
               <form id="profile-update-form" class="stacked-form">
                 <div class="form-group">
-                  <label for="prof-username">Username</label>
+                  <label for="prof-username">Username (Account ID)</label>
                   <input type="text" id="prof-username" disabled style="opacity: 0.7; cursor: not-allowed;">
                 </div>
                 <div class="form-group">
-                  <label for="prof-name">Name</label>
+                  <label for="prof-name">Display Name</label>
                   <input type="text" id="prof-name" required>
                 </div>
                 <div class="form-group">
-                  <label for="prof-bio">Bio</label>
-                  <input type="text" id="prof-bio" placeholder="Bio">
+                  <label for="prof-bio">Workspace Bio / Focus Goal</label>
+                  <input type="text" id="prof-bio" placeholder="e.g. Computer Science Portfolio">
                 </div>
-                <button type="submit" class="btn primary">Save</button>
+                <button type="submit" class="btn primary">Update Profile</button>
               </form>
             </div>
 
             <div class="panel">
-              <h3>Notifications</h3>
+              <h3>Universal Push Notifications</h3>
               <div class="system-health-list" style="margin-bottom: 14px;">
                 <div class="health-item">
-                  <span>Permission</span>
+                  <span>System Permission</span>
                   <strong id="prof-notif-permission">Checking...</strong>
                 </div>
               </div>
               <div style="display: flex; gap: 10px; flex-wrap: wrap;">
-                <button type="button" id="request-notif-btn" class="btn primary">Enable</button>
-                <button type="button" id="test-notif-btn" class="btn secondary">Test</button>
+                <button type="button" id="request-notif-btn" class="btn primary">Enable Push Alerts</button>
+                <button type="button" id="test-notif-btn" class="btn secondary">Send Test Alert</button>
               </div>
             </div>
           </div>
 
           <div class="panel-group">
             <div class="panel">
-              <h3>Password</h3>
+              <h3>Change Password</h3>
               <form id="change-password-form" class="stacked-form">
                 <div class="form-group">
-                  <label for="cp-current">Current</label>
-                  <input type="password" id="cp-current" placeholder="Current password" required>
+                  <label for="cp-current">Current Password</label>
+                  <input type="password" id="cp-current" placeholder="Enter current password" required>
                 </div>
                 <div class="form-group">
-                  <label for="cp-new">New</label>
-                  <input type="password" id="cp-new" placeholder="At least 8 characters" minlength="8" required>
+                  <label for="cp-new">New Password</label>
+                  <input type="password" id="cp-new" placeholder="Enter new password" minlength="8" required>
                 </div>
                 <div class="form-group">
-                  <label for="cp-confirm">Confirm</label>
-                  <input type="password" id="cp-confirm" placeholder="Repeat password" required>
+                  <label for="cp-confirm">Confirm New Password</label>
+                  <input type="password" id="cp-confirm" placeholder="Repeat new password" required>
                 </div>
-                <button type="submit" class="btn primary">Update</button>
+                <button type="submit" class="btn primary">Update Password</button>
               </form>
             </div>
 
             <div class="panel">
-              <h3>Recovery</h3>
+              <h3>Security Question & Secret Word</h3>
               <form id="security-question-form" class="stacked-form">
                 <div class="form-group">
-                  <label for="sq-hint">Question</label>
-                  <input type="text" id="sq-hint" placeholder="Security question" required>
+                  <label for="sq-hint">Hint Question</label>
+                  <input type="text" id="sq-hint" placeholder="Hint question" required>
                 </div>
                 <div class="form-group">
-                  <label for="sq-secret">Answer</label>
-                  <input type="text" id="sq-secret" placeholder="Answer" required>
+                  <label for="sq-secret">Secret Word (Answer)</label>
+                  <input type="text" id="sq-secret" placeholder="Enter secret word" required>
                 </div>
-                <button type="submit" class="btn secondary">Save</button>
+                <button type="submit" class="btn secondary">Save Security Question</button>
               </form>
             </div>
           </div>
